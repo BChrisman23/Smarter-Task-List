@@ -15,6 +15,8 @@ Keeping track of assignments that need completed as well as their due dates and 
 - Prints task information when prompted by the user
 - Writes task list to objects.txt
 
+https://youtu.be/jsOQ7MBoupg
+
 ![Flowchart](docs/Flowchart.drawio.png)
 
 ## Tech Stack
